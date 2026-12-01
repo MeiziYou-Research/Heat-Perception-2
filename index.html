@@ -9062,14 +9062,14 @@
 </script>
 
 <style id="about-citation-layout-style">
-  #about-section.about-minimal-section { padding: 72px 0 68px !important; }
+  #about-section.about-minimal-section { padding: 64px 0 50px !important; }
   #about-section,
   #about-section * { font-family: Arial, "Helvetica Neue", sans-serif !important; }
   #about-section .about-minimal-inner {
     width: min(1200px, calc(100% - 64px)) !important;
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) !important;
     column-gap: 44px !important;
-    row-gap: 36px !important;
+    row-gap: 30px !important;
   }
   #about-section .about-col-citation,
   #about-section .about-col-contact { grid-column: 1 / -1 !important; }
@@ -9079,6 +9079,7 @@
   #about-section .about-col-acknowledgements { order: 4; }
   #about-section .about-col-citation { order: 5; }
   #about-section .about-col-contact { order: 6; }
+  #about-section .about-col-copyright { order: 7; grid-column: 1 / -1 !important; }
   #about-section .about-minimal-heading {
     margin: 0 0 14px !important;
     font-size: 18px !important;
@@ -9118,25 +9119,24 @@
   #about-section .about-citation-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: stretch;
-    gap: 16px;
-    margin-top: 16px;
+    align-items: start;
+    gap: 24px;
+    margin-top: 14px;
   }
   #about-section .about-citation-card {
     min-width: 0;
-    display: flex;
-    flex-direction: column;
-    padding: 18px 19px;
-    border: 1px solid #e3e5e1;
-    border-radius: 4px;
-    background: rgba(255,255,255,.38);
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
   }
   #about-section .about-citation-card-head {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    margin-bottom: 12px;
+    margin-bottom: 9px;
   }
   #about-section .about-citation-card h4 {
     margin: 0;
@@ -9149,45 +9149,38 @@
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    padding: 5px 7px;
-    border: 1px solid #bac5c8;
-    border-radius: 4px;
+    padding: 2px 0;
+    border: 0;
+    border-radius: 0;
     background: transparent;
-    color: #213c48;
+    color: #486d87;
     font-size: 12px;
     line-height: 1.3;
     cursor: pointer;
   }
   #about-section .about-copy-citation svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; }
   #about-section .about-copy-citation:hover,
-  #about-section .about-copy-citation:focus-visible { background: #e7efec; }
+  #about-section .about-copy-citation:focus-visible { background: transparent; text-decoration: underline; text-underline-offset: 3px; }
   #about-section .about-citation-card > p { margin: 0 0 9px !important; font-size: 14px !important; line-height: 1.55 !important; color: #3b3b3b !important; }
-  #about-section .about-citation-card .about-citation-meta {
-    margin-bottom: 5px !important;
-    color: #646a69 !important;
-    font-size: 12px !important;
-  }
   #about-section .about-citation-card a,
   #about-section .about-col-contact a { overflow-wrap: anywhere; word-break: break-word; }
+  #about-section .about-citation-card a,
+  #about-section .about-col-contact a { color: #486d87 !important; -webkit-text-fill-color: #486d87 !important; }
   #about-section .about-citation-card a { font-size: 14px; line-height: 1.5; }
-  #about-section .about-citation-card .about-citation-rights {
-    margin: auto 0 0 !important;
-    padding-top: 12px;
-    font-size: 12px !important;
-    line-height: 1.5 !important;
-    color: #646a69 !important;
-  }
-  #about-section .about-col-contact p { margin-bottom: 4px !important; }
-  #about-section .about-col-contact a { font-size: 15px; line-height: 1.5; }
+  #about-section .about-col-contact p { margin-bottom: 0 !important; }
+  #about-section .about-col-contact a { font-size: inherit; line-height: inherit; }
+  #about-section .about-col-copyright { text-align: center; }
+  #about-section .about-col-copyright p { margin: 0 0 3px; font-size: 12px; line-height: 1.5; color: #858b89; }
   @media (max-width: 900px) {
     #about-section .about-minimal-inner { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) !important; }
     #about-section .about-citation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 680px) {
-    #about-section.about-minimal-section { padding: 48px 0 46px !important; }
-    #about-section .about-minimal-inner { width: calc(100% - 36px) !important; grid-template-columns: minmax(0, 1fr) !important; row-gap: 34px !important; }
+    #about-section.about-minimal-section { padding: 44px 0 38px !important; }
+    #about-section .about-minimal-inner { width: calc(100% - 36px) !important; grid-template-columns: minmax(0, 1fr) !important; row-gap: 28px !important; }
     #about-section .about-col-citation,
-    #about-section .about-col-contact { grid-column: auto !important; }
+    #about-section .about-col-contact,
+    #about-section .about-col-copyright { grid-column: auto !important; }
     #about-section .about-citation-grid { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
@@ -9277,52 +9270,46 @@
 
     <div class="about-minimal-col about-col-citation">
       <h3 class="about-minimal-heading">Citation</h3>
-      <p class="about-citation-intro">Any use of the research findings, data, analytical code, or interactive website in publications or other outputs must appropriately acknowledge and cite the corresponding original work using the references provided below.</p>
+      <p class="about-citation-intro">Please cite the relevant research outputs when using the findings, data, analytical code, or website.</p>
       <div class="about-citation-grid">
         <div class="about-citation-card">
           <div class="about-citation-card-head"><h4>Publication</h4><button type="button" class="about-copy-citation" data-citation="publication" aria-label="Copy publication citation"><svg aria-hidden="true" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" rx="1"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg><span class="about-copy-label">Copy citation</span></button></div>
           <p>You, M., Yang, T., Huang, J., Qiu, W., Yang, Z., Guan, C., Guo, Y. &amp; Ji, J. Attention–emotion signatures of urban heat perception. <em>Nature Climate Change</em> (2026).</p>
-          <p class="about-citation-meta">Nature Climate Change · DOI</p>
           <a href="https://doi.org/10.1038/s41558-026-02799-3" target="_blank" rel="noopener noreferrer">DOI: 10.1038/s41558-026-02799-3</a>
         </div>
         <div class="about-citation-card">
           <div class="about-citation-card-head"><h4>Website</h4><button type="button" class="about-copy-citation" data-citation="website" aria-label="Copy website citation"><svg aria-hidden="true" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" rx="1"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg><span class="about-copy-label">Copy citation</span></button></div>
           <p>You, M., Xu, L. &amp; Qiu, W. <em>Attention–emotion signatures of urban heat perception.</em> GitHub (2026).</p>
-          <p class="about-citation-meta">GitHub Pages · Interactive website</p>
           <a href="https://meiziyou-research.github.io/Heat-Perception-2/" target="_blank" rel="noopener noreferrer">Website</a>
-          <p class="about-citation-rights">Website and interactive visualisations © 2026 Meizi You, Laipeng Xu and Waishan Qiu.</p>
         </div>
         <div class="about-citation-card">
           <div class="about-citation-card-head"><h4>Data &amp; Code</h4><button type="button" class="about-copy-citation" data-citation="data" aria-label="Copy data and code citation"><svg aria-hidden="true" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" rx="1"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg><span class="about-copy-label">Copy citation</span></button></div>
           <p>You, M. <em>Attention–emotion signatures of urban heat perception.</em> Version v1.0.0. Zenodo (2026).</p>
-          <p class="about-citation-meta">Zenodo · DOI · GitHub repository</p>
           <a href="https://doi.org/10.5281/zenodo.23038740" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23038740</a><br>
           <a href="https://github.com/MeiziYou-Research/Heat-Perception-2" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-          <p class="about-citation-rights">Research-generated data products and original analytical code © 2026 Meizi You.</p>
         </div>
       </div>
     </div>
 
     <div class="about-minimal-col about-col-origin-funding">
       <h3 class="about-minimal-heading">Research Origin &amp; Funding</h3>
-      <p>This study is entirely based on the doctoral research of Dr. Meizi You and forms part of the Heat Perception research series initiated and led by her.</p>
-      <p>At the inception of this research, the Peking University–Lincoln Institute Center for Urban Development and Land Policy (PLC) provided initial financial support through its Dissertation Research Fund awarded to Meizi.</p>
-      <p>The research also received early-stage support through the NYU Shanghai Research Excellence Award and the Urban Digital Transformation and Healthy City Award at the 19th International Association for China Planning (IACP) Conference.</p>
-      <p>During the subsequent development of the research, when its outcomes remained uncertain, Dr. Tianren Yang, Dr. Jianxiang Huang, and Dr. Waishan Qiu generously provided financial support, enabling the continued development and completion of the study.</p>
-      <p>Special thanks are extended to Dr. ChengHe Guan for supporting the reimbursement of the remaining research expenses.</p>
+      <p>This study is entirely based on the doctoral research of Dr. Meizi You and forms part of the Heat Perception research series initiated and led by her. At its inception, the research received financial support from the Peking University–Lincoln Institute Center for Urban Development and Land Policy (PLC) through its Dissertation Research Fund awarded to Meizi You. Additional early-stage support came from the NYU Shanghai Research Excellence Award and the Urban Digital Transformation and Healthy City Award at the 19th International Association for China Planning (IACP) Conference. During the development of the research, when its outcomes remained uncertain, Prof. Tianren Yang, Prof. Jianxiang Huang, and Prof. Waishan Qiu generously provided financial support that enabled its continued development and completion. Special thanks are extended to Prof. ChengHe Guan for supporting the reimbursement of the remaining research expenses.</p>
       <p>No financial support was received from Tsinghua University Vanke School of Public Health or Dr. John S. Ji at any stage of this research.</p>
     </div>
 
     <div class="about-minimal-col about-col-acknowledgements">
       <h3 class="about-minimal-heading">Acknowledgements</h3>
-      <p>We sincerely thank Prof. Xiaoyong Chen, Prof. Xuechu Chen, Prof. Kun Song, Prof. Mi Diao, Prof. Zhaowu Yu, Prof. Jianyang Xia, Prof. Min Liu, Prof. Wenhui You, and Prof. Erqian Cui for their valuable academic guidance, constructive comments, and suggestions throughout the development of this doctoral research.</p>
-      <p>We also acknowledge Iconfont, Mapbox, and OpenStreetMap contributors for the technical resources used in the interactive website.</p>
+      <p>We sincerely thank Prof. Xiaoyong Chen, Prof. Xuechu Chen, Prof. Kun Song, Prof. Mi Diao, Prof. Zhaowu Yu, Prof. Jianyang Xia, Prof. Min Liu, Prof. Wenhui You, and Prof. Erqian Cui for their valuable academic guidance, constructive comments, and suggestions throughout the development of this doctoral research. We also acknowledge Iconfont, Mapbox, and OpenStreetMap contributors for the technical resources used in the interactive website.</p>
     </div>
 
     <div class="about-minimal-col about-col-contact">
       <h3 class="about-minimal-heading">Contact</h3>
-      <p>For inquiries regarding this research, data access, analytical code, website usage, permissions, or future academic collaborations, please contact Dr. Meizi You.</p>
-      <a href="mailto:meizi.you2026@gmail.com">meizi.you2026@gmail.com</a>
+      <p>Please contact Meizi You: <a href="mailto:meizi.you2026@gmail.com">meizi.you2026@gmail.com</a></p>
+    </div>
+
+    <div class="about-minimal-col about-col-copyright">
+      <p>Research data and analytical code © 2026 Meizi You.</p>
+      <p>Website and interactive visualisations © 2026 Meizi You, Laipeng Xu and Waishan Qiu.</p>
     </div>
 
   </div>
