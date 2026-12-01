@@ -9161,12 +9161,13 @@
   #about-section .about-copy-citation svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; }
   #about-section .about-copy-citation:hover,
   #about-section .about-copy-citation:focus-visible { background: transparent; text-decoration: underline; text-underline-offset: 3px; }
-  #about-section .about-citation-card > p { margin: 0 0 9px !important; font-size: 14px !important; line-height: 1.55 !important; color: #3b3b3b !important; }
+  #about-section .about-citation-card > p { margin: 0 0 9px !important; font-size: 15px !important; line-height: 1.65 !important; font-weight: 400 !important; color: #3b3b3b !important; text-align: left !important; }
   #about-section .about-citation-card a,
   #about-section .about-col-contact a { overflow-wrap: anywhere; word-break: break-word; }
   #about-section .about-citation-card a,
   #about-section .about-col-contact a { color: #486d87 !important; -webkit-text-fill-color: #486d87 !important; }
-  #about-section .about-citation-card a { font-size: 14px; line-height: 1.5; }
+  #about-section .about-citation-card p a { font-size: inherit; line-height: inherit; }
+  #about-section .about-citation-card > a { display: inline-block; margin-top: 4px; font-size: 14px; line-height: 1.5; }
   #about-section .about-col-contact p { margin-bottom: 0 !important; }
   #about-section .about-col-contact a { font-size: inherit; line-height: inherit; }
   #about-section .about-col-copyright { text-align: center; }
@@ -9237,6 +9238,10 @@
               Zhengyu Yang
             </a>
 
+            <a href="https://scholar.google.com/citations?user=VXqmlksAAAAJ&amp;hl=en" class="about-minimal-link" target="_blank" rel="noopener noreferrer">
+              ChengHe Guan
+            </a>
+
             <a href="https://scholar.google.com/citations?hl=en&amp;user=1c9p-KoAAAAJ" class="about-minimal-link" target="_blank" rel="noopener noreferrer">
               Yuming Guo
             </a>
@@ -9270,31 +9275,28 @@
 
     <div class="about-minimal-col about-col-citation">
       <h3 class="about-minimal-heading">Citation</h3>
-      <p class="about-citation-intro">Please cite the relevant research outputs when using the findings, data, analytical code, or website.</p>
+      <p class="about-citation-intro">Any use of the research findings, data, analytical code, website, or visualisations must be accompanied by appropriate attribution and citation of the original work. We reserve the right to take appropriate action in cases of copyright infringement, plagiarism, or non-compliance with applicable attribution and licensing requirements.</p>
       <div class="about-citation-grid">
         <div class="about-citation-card">
+          <div class="about-citation-card-head"><h4>Data &amp; Code</h4><button type="button" class="about-copy-citation" data-citation="data" aria-label="Copy data and code citation"><svg aria-hidden="true" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" rx="1"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg><span class="about-copy-label">Copy citation</span></button></div>
+          <p>You, M. <em>Attention–emotion signatures of urban heat perception.</em> Version v1.0.0. Zenodo <a href="https://doi.org/10.5281/zenodo.23038740" target="_blank" rel="noopener noreferrer">https://doi.org/10.5281/zenodo.23038740</a> (2026).</p>
+          <a href="https://github.com/MeiziYou-Research/Heat-Perception-2" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        </div>
+        <div class="about-citation-card">
           <div class="about-citation-card-head"><h4>Publication</h4><button type="button" class="about-copy-citation" data-citation="publication" aria-label="Copy publication citation"><svg aria-hidden="true" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" rx="1"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg><span class="about-copy-label">Copy citation</span></button></div>
-          <p>You, M., Yang, T., Huang, J., Qiu, W., Yang, Z., Guan, C., Guo, Y. &amp; Ji, J. Attention–emotion signatures of urban heat perception. <em>Nature Climate Change</em> (2026).</p>
-          <a href="https://doi.org/10.1038/s41558-026-02799-3" target="_blank" rel="noopener noreferrer">DOI: 10.1038/s41558-026-02799-3</a>
+          <p>You, M., Yang, T., Huang, J., Qiu, W., Yang, Z., Guan, C., Guo, Y. &amp; Ji, J. Attention–emotion signatures of urban heat perception. <em>Nature Climate Change</em> <a href="https://doi.org/10.1038/s41558-026-02799-3" target="_blank" rel="noopener noreferrer">https://doi.org/10.1038/s41558-026-02799-3</a> (2026).</p>
         </div>
         <div class="about-citation-card">
           <div class="about-citation-card-head"><h4>Website</h4><button type="button" class="about-copy-citation" data-citation="website" aria-label="Copy website citation"><svg aria-hidden="true" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" rx="1"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg><span class="about-copy-label">Copy citation</span></button></div>
-          <p>You, M., Xu, L. &amp; Qiu, W. <em>Attention–emotion signatures of urban heat perception.</em> GitHub (2026).</p>
-          <a href="https://meiziyou-research.github.io/Heat-Perception-2/" target="_blank" rel="noopener noreferrer">Website</a>
-        </div>
-        <div class="about-citation-card">
-          <div class="about-citation-card-head"><h4>Data &amp; Code</h4><button type="button" class="about-copy-citation" data-citation="data" aria-label="Copy data and code citation"><svg aria-hidden="true" viewBox="0 0 16 16"><rect x="5" y="5" width="9" height="9" rx="1"/><path d="M11 5V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg><span class="about-copy-label">Copy citation</span></button></div>
-          <p>You, M. <em>Attention–emotion signatures of urban heat perception.</em> Version v1.0.0. Zenodo (2026).</p>
-          <a href="https://doi.org/10.5281/zenodo.23038740" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23038740</a><br>
-          <a href="https://github.com/MeiziYou-Research/Heat-Perception-2" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <p>You, M., Xu, L. &amp; Qiu, W. <em>Attention–emotion signatures of urban heat perception.</em> GitHub <a href="https://meiziyou-research.github.io/Heat-Perception-2/" target="_blank" rel="noopener noreferrer">https://meiziyou-research.github.io/Heat-Perception-2/</a> (2026).</p>
         </div>
       </div>
     </div>
 
     <div class="about-minimal-col about-col-origin-funding">
       <h3 class="about-minimal-heading">Research Origin &amp; Funding</h3>
-      <p>This study is entirely based on the doctoral research of Dr. Meizi You and forms part of the Heat Perception research series initiated and led by her. At its inception, the research received financial support from the Peking University–Lincoln Institute Center for Urban Development and Land Policy (PLC) through its Dissertation Research Fund awarded to Meizi You. Additional early-stage support came from the NYU Shanghai Research Excellence Award and the Urban Digital Transformation and Healthy City Award at the 19th International Association for China Planning (IACP) Conference. During the development of the research, when its outcomes remained uncertain, Prof. Tianren Yang, Prof. Jianxiang Huang, and Prof. Waishan Qiu generously provided financial support that enabled its continued development and completion. Special thanks are extended to Prof. ChengHe Guan for supporting the reimbursement of the remaining research expenses.</p>
-      <p>No financial support was received from Tsinghua University Vanke School of Public Health or Dr. John S. Ji at any stage of this research.</p>
+      <p>This study is entirely based on the doctoral research of Dr. Meizi You and forms part of the Heat Perception research series initiated and led by her. At its inception, before any research findings had been established, the research received initial financial support from the Peking University–Lincoln Institute Center for Urban Development and Land Policy (PLC) through its Dissertation Research Fund awarded to Meizi You. Additional early-stage support came from the NYU Shanghai Research Excellence Award and the Urban Digital Transformation and Healthy City Award at the 19th International Association for China Planning (IACP) Conference. During the subsequent development of the research, when its outcomes remained uncertain, Prof. Tianren Yang, Prof. Jianxiang Huang, and Prof. Waishan Qiu generously provided financial support, enabling its continued development and completion. Special thanks are extended to Prof. ChengHe Guan for supporting the reimbursement of the remaining research expenses.</p>
+      <p>No financial support was received from Tsinghua University Vanke School of Public Health or Dr. John S. Ji at any stage of this research. Dr. Ji has stated that he has ended his collaboration on this research and will not be involved in future studies in the Heat Perception series.</p>
     </div>
 
     <div class="about-minimal-col about-col-acknowledgements">
@@ -9304,7 +9306,7 @@
 
     <div class="about-minimal-col about-col-contact">
       <h3 class="about-minimal-heading">Contact</h3>
-      <p>Please contact Meizi You: <a href="mailto:meizi.you2026@gmail.com">meizi.you2026@gmail.com</a></p>
+      <p>For research inquiries, data and code access, or academic collaborations, please contact Meizi You: <a href="mailto:meizi.you2026@gmail.com">meizi.you2026@gmail.com</a>.</p>
     </div>
 
     <div class="about-minimal-col about-col-copyright">
@@ -9319,9 +9321,9 @@
 <script id="about-copy-citation-script">
 (() => {
   const citations = {
-    publication: 'You, M., Yang, T., Huang, J., Qiu, W., Yang, Z., Guan, C., Guo, Y. & Ji, J. Attention–emotion signatures of urban heat perception. Nature Climate Change (2026). https://doi.org/10.1038/s41558-026-02799-3',
-    website: 'You, M., Xu, L. & Qiu, W. Attention–emotion signatures of urban heat perception. GitHub (2026). https://meiziyou-research.github.io/Heat-Perception-2/',
-    data: 'You, M. Attention–emotion signatures of urban heat perception. Version v1.0.0. Zenodo (2026). https://doi.org/10.5281/zenodo.23038740'
+    publication: 'You, M., Yang, T., Huang, J., Qiu, W., Yang, Z., Guan, C., Guo, Y. & Ji, J. Attention–emotion signatures of urban heat perception. Nature Climate Change https://doi.org/10.1038/s41558-026-02799-3 (2026).',
+    website: 'You, M., Xu, L. & Qiu, W. Attention–emotion signatures of urban heat perception. GitHub https://meiziyou-research.github.io/Heat-Perception-2/ (2026).',
+    data: 'You, M. Attention–emotion signatures of urban heat perception. Version v1.0.0. Zenodo https://doi.org/10.5281/zenodo.23038740 (2026).'
   };
   document.querySelectorAll('#about-section .about-copy-citation').forEach(button => {
     button.addEventListener('click', async () => {
