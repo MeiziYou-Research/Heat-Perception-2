@@ -9066,6 +9066,7 @@
   #about-section,
   #about-section * { font-family: Arial, "Helvetica Neue", sans-serif !important; }
   #about-section .about-minimal-inner {
+    --about-body-color: #3b3b3b;
     width: min(1200px, calc(100% - 64px)) !important;
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) !important;
     column-gap: 44px !important;
@@ -9096,7 +9097,7 @@
     font-size: 15px !important;
     line-height: 1.65 !important;
     font-weight: 400 !important;
-    color: #3b3b3b !important;
+    color: var(--about-body-color) !important;
     text-align: left !important;
   }
   #about-section .about-minimal-text p:last-child,
@@ -9108,7 +9109,7 @@
     font-size: 14px !important;
     font-weight: 600 !important;
     font-style: normal !important;
-    color: #3b3b3b !important;
+    color: var(--about-body-color) !important;
   }
   #about-section .about-team-group-names { gap: 5px !important; }
   #about-section .about-team-group-names .about-minimal-link {
@@ -9161,7 +9162,7 @@
   #about-section .about-copy-citation svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; }
   #about-section .about-copy-citation:hover,
   #about-section .about-copy-citation:focus-visible { background: transparent; text-decoration: underline; text-underline-offset: 3px; }
-  #about-section .about-citation-card > p { margin: 0 0 9px !important; font-size: 15px !important; line-height: 1.65 !important; font-weight: 400 !important; color: #3b3b3b !important; text-align: left !important; }
+  #about-section .about-citation-card > p { margin: 0 0 9px !important; font-size: 15px !important; line-height: 1.65 !important; font-weight: 400 !important; color: var(--about-body-color) !important; text-align: left !important; }
   #about-section .about-citation-card a,
   #about-section .about-col-contact a { overflow-wrap: anywhere; word-break: break-word; }
   #about-section .about-citation-card a,
